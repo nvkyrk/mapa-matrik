@@ -32,6 +32,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ],
  "points": [
@@ -55,6 +59,39 @@
    "year": 1855,
    "place": "Hvozd",
    "by": "santicz88"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1850,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1828,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1834,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1838,
+   "months": "IV–XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1845,
+   "by": "nvkyrk"
   }
  ]
 }

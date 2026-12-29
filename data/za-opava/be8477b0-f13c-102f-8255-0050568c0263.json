@@ -155,6 +155,30 @@
    "months": "VII",
    "place": "Těškovice",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 1,
+   "type": "N",
+   "year": 1806,
+   "months": "II",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1838,
+   "months": "IV",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1855,
+   "months": "III",
+   "place": "Těškovice",
+   "by": "nvkyrk"
   }
  ],
  "notes": [
@@ -169,6 +193,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

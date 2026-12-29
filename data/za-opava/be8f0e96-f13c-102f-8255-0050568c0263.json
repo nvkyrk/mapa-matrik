@@ -45,12 +45,37 @@
    "year": 1891,
    "months": "VI",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1876,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 61,
+   "type": "Z",
+   "year": 1902,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 62,
+   "type": "Z",
+   "year": 1902,
+   "months": "VIII",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

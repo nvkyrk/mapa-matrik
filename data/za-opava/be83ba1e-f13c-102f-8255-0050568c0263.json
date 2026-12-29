@@ -30,12 +30,47 @@
    "year": 1860,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1847,
+   "place": "Bítov",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1848,
+   "months": "I",
+   "place": "Bítov",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1824,
+   "months": "XII",
+   "place": "Lhotka",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1825,
+   "months": "III",
+   "place": "Lhotka",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ],
  "notes": [

@@ -27,12 +27,64 @@
    "year": 1813,
    "months": "VII",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1793,
+   "months": "X",
+   "place": "Dětmarovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1797,
+   "months": "IX",
+   "place": "Dětmarovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 37,
+   "type": "O",
+   "year": 1804,
+   "months": "II",
+   "place": "Dětmarovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 41,
+   "type": "O",
+   "year": 1810,
+   "months": "II",
+   "place": "Dětmarovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 48,
+   "type": "O",
+   "year": 1821,
+   "months": "III",
+   "place": "Dětmarovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 87,
+   "type": "O",
+   "year": 1804,
+   "months": "V",
+   "place": "Koukolná",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

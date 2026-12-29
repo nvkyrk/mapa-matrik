@@ -16,12 +16,37 @@
    "year": 1774,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 34,
+   "type": "N",
+   "year": 1742,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 161,
+   "type": "O",
+   "year": 1734,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 201,
+   "type": "O",
+   "year": 1770,
+   "months": "X",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

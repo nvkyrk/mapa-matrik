@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be90e838-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be90e838-f13c-102f-8255-0050568c0263",
+ "signature": "Bi VII 5",
+ "parish": "Lubojaty",
+ "records": {
+  "N": "1771–1784",
+  "O": "1771–1784",
+  "Z": "1771–1784"
+ },
+ "places": [
+  "Lubojaty",
+  "Lhotka",
+  "Bítov"
+ ],
+ "scans": 30,
+ "points": [
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1771,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 21,
+   "type": "O",
+   "year": 1782,
+   "months": "VI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

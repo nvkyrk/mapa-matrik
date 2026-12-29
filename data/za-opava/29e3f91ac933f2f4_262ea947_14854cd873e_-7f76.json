@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:262ea947:14854cd873e:-7f76",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:262ea947:14854cd873e:-7f76",
+ "signature": "Z Bílá Lhota 1897–1949",
+ "parish": "Bílá Lhota",
+ "records": {
+  "Z": "1897–1949"
+ },
+ "places": [
+  "Bílá Lhota",
+  "Řimice"
+ ],
+ "scans": 116,
+ "points": [
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1907,
+   "page": "24–25",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1915,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1941,
+   "months": "VI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

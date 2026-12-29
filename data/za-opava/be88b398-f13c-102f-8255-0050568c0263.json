@@ -119,12 +119,98 @@
    "place": "Prstná",
    "page": "30–31",
    "by": "jkasztur"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1820,
+   "place": "Petrovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 15,
+   "type": "O",
+   "year": 1828,
+   "place": "Petrovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1835,
+   "place": "Petrovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1848,
+   "place": "Petrovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 35,
+   "type": "O",
+   "year": 1854,
+   "place": "Petrovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 40,
+   "type": "O",
+   "year": 1858,
+   "place": "Petrovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1823,
+   "year_to": 1825,
+   "place": "Závada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1829,
+   "year_to": 1835,
+   "place": "Závada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1848,
+   "year_to": 1850,
+   "place": "Závada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1849,
+   "months": "VI",
+   "place": "Závada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 77,
+   "type": "O",
+   "year": 1854,
+   "year_to": 1855,
+   "place": "Závada",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "jkasztur",
    "date": "2026-12-25"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

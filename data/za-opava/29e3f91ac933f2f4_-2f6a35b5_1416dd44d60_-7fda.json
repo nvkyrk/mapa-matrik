@@ -1,0 +1,44 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7fda",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2f6a35b5:1416dd44d60:-7fda",
+ "signature": "Z Morávka 1859–1949",
+ "parish": "Morávka",
+ "records": {
+  "Z": "1859–1949"
+ },
+ "places": [
+  "Krásná",
+  "Pražmo",
+  "Raškovice",
+  "Staré Hamry"
+ ],
+ "scans": 154,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1895,
+   "months": "III",
+   "place": "Krásná",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 39,
+   "type": "Z",
+   "year": 1897,
+   "months": "VII",
+   "place": "Krásná",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

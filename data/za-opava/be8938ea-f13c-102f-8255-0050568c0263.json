@@ -114,6 +114,14 @@
    "months": "VII",
    "place": "Orlová",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 129,
+   "type": "Z",
+   "year": 1868,
+   "months": "XII",
+   "place": "Poruba",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -124,6 +132,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

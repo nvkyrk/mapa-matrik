@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8f1828-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8f1828-f13c-102f-8255-0050568c0263",
+ "signature": "Z, iZ Slezská Ostrava 1908–1917",
+ "parish": "Slezská Ostrava",
+ "records": {
+  "Z": "1908–1917",
+  "iZ": "1908–1917"
+ },
+ "places": [
+  "Slezská Ostrava"
+ ],
+ "scans": 320,
+ "points": [
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1909,
+   "months": "X",
+   "page": "66–67",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

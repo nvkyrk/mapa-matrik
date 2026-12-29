@@ -158,6 +158,13 @@
    "year": 1779,
    "months": "I",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 174,
+   "type": "N",
+   "year": 1776,
+   "months": "IV",
+   "by": "nvkyrk"
   }
  ],
  "notes": [
@@ -171,6 +178,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be98689c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be98689c-f13c-102f-8255-0050568c0263",
+ "signature": "N Bílá Lhota 1892–1915",
+ "parish": "Bílá Lhota",
+ "records": {
+  "N": "1892–1915"
+ },
+ "places": [
+  "Bílá Lhota",
+  "Červená Lhota",
+  "Hrabí",
+  "Měník",
+  "Pateřín",
+  "Řimice"
+ ],
+ "scans": 400,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1896,
+   "months": "IX",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

@@ -51,12 +51,65 @@
    "type": "O",
    "year": 1773,
    "by": "schranka"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1734,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 7,
+   "type": "O",
+   "year": 1735,
+   "months": "II–V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1736,
+   "months": "II–IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 14,
+   "type": "O",
+   "year": 1736,
+   "months": "IX–XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 73,
+   "type": "O",
+   "year": 1750,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1759,
+   "months": "X–XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 202,
+   "type": "O",
+   "year": 1781,
+   "months": "VI",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

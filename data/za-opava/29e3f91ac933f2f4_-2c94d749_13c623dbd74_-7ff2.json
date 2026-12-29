@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-2c94d749:13c623dbd74:-7ff2",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-2c94d749:13c623dbd74:-7ff2",
+ "signature": "N Morávka 1879–1910",
+ "parish": "Morávka",
+ "records": {
+  "N": "1879–1910"
+ },
+ "places": [
+  "Krásná",
+  "Raškovice"
+ ],
+ "scans": 99,
+ "points": [
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1880,
+   "year_to": 1881,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1883,
+   "months": "VIII–X",
+   "page": "22",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1885,
+   "months": "II–VI",
+   "page": "30–31",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1885,
+   "year_to": 1886,
+   "page": "34",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

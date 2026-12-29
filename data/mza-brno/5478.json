@@ -23,6 +23,10 @@
   {
    "by": "santicz88",
    "date": "2026-12-21"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ],
  "points": [
@@ -49,6 +53,122 @@
    "type": "Z",
    "year": 1742,
    "by": "santicz88"
+  },
+  {
+   "scan": 44,
+   "type": "N",
+   "year": 1715,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1723,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 93,
+   "type": "N",
+   "year": 1726,
+   "months": "XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1732,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1737,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 148,
+   "type": "O",
+   "year": 1713,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 163,
+   "type": "O",
+   "year": 1721,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1733,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 183,
+   "type": "O",
+   "year": 1736,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 189,
+   "type": "N",
+   "year": 1741,
+   "months": "XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 205,
+   "type": "Z",
+   "year": 1709,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 211,
+   "type": "Z",
+   "year": 1711,
+   "months": "XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1717,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 237,
+   "type": "Z",
+   "year": 1720,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 238,
+   "type": "Z",
+   "year": 1720,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 267,
+   "type": "Z",
+   "year": 1733,
+   "months": "VIII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 280,
+   "type": "O",
+   "year": 1743,
+   "by": "nvkyrk"
   }
  ]
 }

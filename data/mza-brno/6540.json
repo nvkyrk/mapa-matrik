@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6540",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6540",
+ "signature": "N, O, Z Náměšť nad Oslavou 1673–1692, kniha č. 10716",
+ "parish": "Náměšť nad Oslavou",
+ "records": {
+  "N": "1673–1692",
+  "O": "1673–1692",
+  "Z": "1673–1692"
+ },
+ "places": [
+  "Náměšť nad Oslavou"
+ ],
+ "scans": 176,
+ "points": [
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1688,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1689,
+   "months": "III",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

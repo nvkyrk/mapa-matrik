@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be888e36-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be888e36-f13c-102f-8255-0050568c0263",
+ "signature": "N Doubrava 1850–1898",
+ "parish": "Doubrava",
+ "records": {
+  "N": "1850–1898"
+ },
+ "places": [
+  "Doubrava"
+ ],
+ "scans": 262,
+ "points": [
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1854,
+   "months": "I",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

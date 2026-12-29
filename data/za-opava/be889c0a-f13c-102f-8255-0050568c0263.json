@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be889c0a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be889c0a-f13c-102f-8255-0050568c0263",
+ "signature": "N Fryštát 1859–1905",
+ "parish": "Fryštát",
+ "records": {
+  "N": "1859–1905"
+ },
+ "places": [
+  "Bonkov",
+  "Mizerov",
+  "Špluchov",
+  "Vydmuchov",
+  "Fryštát"
+ ],
+ "scans": 385,
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1860,
+   "months": "X",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

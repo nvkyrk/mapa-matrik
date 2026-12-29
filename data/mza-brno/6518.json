@@ -1,0 +1,80 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6518",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6518",
+ "signature": "N Mohelno a vsi 1696–1729, kniha č. 10632",
+ "parish": "Mohelno",
+ "records": {
+  "N": "1696–1729"
+ },
+ "places": [
+  "Mohelno",
+  "Lhánice",
+  "Březník"
+ ],
+ "scans": 100,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1697,
+   "months": "IV",
+   "place": "Mohelno",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1723,
+   "months": "XII",
+   "place": "Mohelno",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 41,
+   "type": "N",
+   "year": 1702,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1699,
+   "months": "X",
+   "place": "Lhánice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1704,
+   "months": "IV",
+   "place": "Lhánice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1729,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1724,
+   "months": "X",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:7b5c30ac:13fc235e0b7:-7fc4",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:7b5c30ac:13fc235e0b7:-7fc4",
+ "signature": "O Doubrava 1898–1945",
+ "parish": "Doubrava",
+ "records": {
+  "O": "1898–1945"
+ },
+ "places": [
+  "Doubrava"
+ ],
+ "scans": 284,
+ "points": [
+  {
+   "scan": 140,
+   "type": "O",
+   "year": 1917,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 154,
+   "type": "O",
+   "year": 1918,
+   "months": "X–XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 200,
+   "type": "O",
+   "year": 1926,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 230,
+   "type": "O",
+   "year": 1933,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

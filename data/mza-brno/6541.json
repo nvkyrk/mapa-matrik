@@ -14,12 +14,37 @@
    "scan": 194,
    "type": "N",
    "year": 1733
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1693,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1695,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1721,
+   "months": "IV",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "michal-source",
    "date": "2026-12-15"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

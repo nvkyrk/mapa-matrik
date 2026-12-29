@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "14018",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/14018",
+ "signature": "Z Pohořelice 1874–1949, kniha 3225",
+ "parish": "Pohořelice",
+ "records": {
+  "Z": "1874–1949"
+ },
+ "places": [
+  "Pohořelice"
+ ],
+ "scans": 244,
+ "points": [
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1917,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1921,
+   "months": "IX",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

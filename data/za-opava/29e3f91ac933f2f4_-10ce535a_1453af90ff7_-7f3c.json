@@ -1,0 +1,115 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-10ce535a:1453af90ff7:-7f3c",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-10ce535a:1453af90ff7:-7f3c",
+ "signature": "Z Hrabůvka 1904–1949",
+ "parish": "Hrabůvka",
+ "records": {
+  "Z": "1904–1949"
+ },
+ "places": [
+  "Hrabůvka"
+ ],
+ "scans": 207,
+ "points": [
+  {
+   "scan": 65,
+   "type": "Z",
+   "year": 1912,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 85,
+   "type": "Z",
+   "year": 1915,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1918,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1921,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1924,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 131,
+   "type": "Z",
+   "year": 1927,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 141,
+   "type": "Z",
+   "year": 1930,
+   "year_to": 1931,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 149,
+   "type": "Z",
+   "year": 1933,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 158,
+   "type": "Z",
+   "year": 1936,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 171,
+   "type": "Z",
+   "year": 1939,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 182,
+   "type": "Z",
+   "year": 1942,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 192,
+   "type": "Z",
+   "year": 1945,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 199,
+   "type": "Z",
+   "year": 1947,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 203,
+   "type": "Z",
+   "year": 1949,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1949,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

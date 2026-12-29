@@ -47,12 +47,30 @@
    "type": "N",
    "year": 1845,
    "by": "mboron"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1812,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 146,
+   "type": "N",
+   "year": 1843,
+   "months": "II",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "mboron",
    "date": "2026-11-17"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

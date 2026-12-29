@@ -16,12 +16,37 @@
    "year": 1903,
    "months": "I",
    "by": "matriky-index"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1900,
+   "months": "VII–VIII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1902,
+   "months": "I–II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1902,
+   "months": "III–IV",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

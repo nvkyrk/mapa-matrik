@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-6467383a:14a3e495562:-7fbe",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-6467383a:14a3e495562:-7fbe",
+ "signature": "VM I 64",
+ "parish": "Valašské Meziříčí",
+ "records": {
+  "Z": "1903–1949",
+  "iZ": "1903–1949"
+ },
+ "places": [
+  "Mštěnovice"
+ ],
+ "scans": 48,
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1908,
+   "year_to": 1909,
+   "page": "14–15",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 10,
+   "type": "Z",
+   "year": 1910,
+   "page": "18",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1910,
+   "year_to": 1911,
+   "page": "19–20",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

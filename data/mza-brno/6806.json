@@ -42,6 +42,26 @@
    "type": "Z",
    "year": 1840,
    "by": "bchts"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1801,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 172,
+   "type": "Z",
+   "year": 1837,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 176,
+   "type": "Z",
+   "year": 1859,
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -52,6 +72,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

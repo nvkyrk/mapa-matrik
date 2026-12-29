@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94d9ac-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94d9ac-f13c-102f-8255-0050568c0263",
+ "signature": "O Moravičany 1678–1798",
+ "parish": "Moravičany",
+ "records": {
+  "O": "1678–1798"
+ },
+ "places": [
+  "Moravičany"
+ ],
+ "points": [
+  {
+   "scan": 80,
+   "type": "O",
+   "year": 1751,
+   "months": "VII–XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 82,
+   "type": "O",
+   "year": 1753,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 83,
+   "type": "O",
+   "year": 1754,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 85,
+   "type": "O",
+   "year": 1755,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 88,
+   "type": "O",
+   "year": 1757,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 91,
+   "type": "O",
+   "year": 1759,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 98,
+   "type": "O",
+   "year": 1762,
+   "months": "II",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

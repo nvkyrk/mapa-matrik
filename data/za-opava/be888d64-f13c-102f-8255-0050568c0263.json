@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be888d64-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be888d64-f13c-102f-8255-0050568c0263",
+ "signature": "N Dětmarovice 1869–1896",
+ "parish": "Dětmarovice",
+ "records": {
+  "N": "1869–1896"
+ },
+ "places": [
+  "Dětmarovice",
+  "Koukolná"
+ ],
+ "scans": 350,
+ "points": [
+  {
+   "scan": 179,
+   "type": "N",
+   "year": 1887,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 209,
+   "type": "N",
+   "year": 1890,
+   "months": "IV",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

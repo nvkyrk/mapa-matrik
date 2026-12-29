@@ -1,0 +1,160 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6220",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6220",
+ "signature": "N Budišov 1691–1746, kniha č. 10090",
+ "parish": "Budišov",
+ "records": {
+  "N": "1691–1746"
+ },
+ "places": [
+  "Budišov"
+ ],
+ "scans": 205,
+ "points": [
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1699,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1703,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1705,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 65,
+   "type": "N",
+   "year": 1709,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 67,
+   "type": "N",
+   "year": 1709,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 68,
+   "type": "N",
+   "year": 1710,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 71,
+   "type": "N",
+   "year": 1711,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 75,
+   "type": "N",
+   "year": 1712,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 80,
+   "type": "N",
+   "year": 1713,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1714,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 87,
+   "type": "N",
+   "year": 1715,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1716,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 95,
+   "type": "N",
+   "year": 1717,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 98,
+   "type": "N",
+   "year": 1718,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 102,
+   "type": "N",
+   "year": 1719,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1720,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1721,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1722,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1723,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1724,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1725,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 130,
+   "type": "N",
+   "year": 1726,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

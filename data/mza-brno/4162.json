@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "4162",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/4162",
+ "signature": "N, O, Z Oslavany 1711–1770, kniha č. 1490",
+ "parish": "Oslavany",
+ "records": {
+  "N": "1711–1770",
+  "O": "1711–1770",
+  "Z": "1711–1770"
+ },
+ "places": [
+  "Oslavany"
+ ],
+ "scans": 628,
+ "points": [
+  {
+   "scan": 308,
+   "type": "N",
+   "year": 1758,
+   "months": "IV",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

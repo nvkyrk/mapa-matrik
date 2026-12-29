@@ -152,6 +152,47 @@
    "scan": 188,
    "type": "N",
    "year": 1782
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1731,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1732,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1737,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1757,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1761,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 117,
+   "type": "N",
+   "year": 1765,
+   "months": "VII",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -174,6 +215,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

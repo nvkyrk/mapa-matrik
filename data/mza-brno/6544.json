@@ -60,6 +60,22 @@
    "page": "214/215",
    "place": "Zňátky",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 248,
+   "type": "N",
+   "year": 1842,
+   "months": "III",
+   "place": "Zňátky",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 249,
+   "type": "N",
+   "year": 1844,
+   "months": "VI",
+   "place": "Zňátky",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -70,6 +86,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

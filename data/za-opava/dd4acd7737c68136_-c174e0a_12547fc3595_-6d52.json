@@ -1,0 +1,62 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "dd4acd7737c68136:-c174e0a:12547fc3595:-6d52",
+ "url": "https://digi.archives.cz/da/permalink?xid=dd4acd7737c68136:-c174e0a:12547fc3595:-6d52",
+ "signature": "F IV 33",
+ "parish": "Fryštát",
+ "records": {
+  "Z": "1893–1931"
+ },
+ "places": [
+  "Fryštát",
+  "Mizerov",
+  "Nové Město"
+ ],
+ "scans": 296,
+ "points": [
+  {
+   "scan": 157,
+   "type": "Z",
+   "year": 1911,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 177,
+   "type": "Z",
+   "year": 1913,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1915,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 223,
+   "type": "Z",
+   "year": 1918,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 255,
+   "type": "Z",
+   "year": 1923,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 287,
+   "type": "Z",
+   "year": 1930,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

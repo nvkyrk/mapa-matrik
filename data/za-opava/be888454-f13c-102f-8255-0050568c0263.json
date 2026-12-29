@@ -34,12 +34,23 @@
    "year": 1848,
    "place": "Skřečoň",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1849,
+   "months": "IV",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

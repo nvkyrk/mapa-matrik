@@ -100,6 +100,69 @@
    "months": "III",
    "place": "Podvihov",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 54,
+   "type": "N",
+   "year": 1797,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1801,
+   "months": "V",
+   "place": "Kyjovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1785,
+   "months": "III",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1785,
+   "months": "VI",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1793,
+   "months": "VII",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1794,
+   "months": "X",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1799,
+   "months": "X",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 138,
+   "type": "N",
+   "year": 1800,
+   "months": "IX",
+   "place": "Těškovice",
+   "by": "nvkyrk"
   }
  ],
  "notes": [
@@ -114,6 +177,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

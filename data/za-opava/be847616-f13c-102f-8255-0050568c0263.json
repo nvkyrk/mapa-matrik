@@ -151,6 +151,61 @@
    "year": 1789,
    "months": "I",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 78,
+   "type": "O",
+   "year": 1771,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 84,
+   "type": "O",
+   "year": 1775,
+   "months": "V",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1783,
+   "months": "V",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 116,
+   "type": "O",
+   "year": 1786,
+   "months": "IX",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1789,
+   "months": "VIII",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 117,
+   "type": "O",
+   "year": 1790,
+   "months": "X",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 118,
+   "type": "O",
+   "year": 1794,
+   "months": "X",
+   "place": "Těškovice",
+   "by": "nvkyrk"
   }
  ],
  "notes": [
@@ -165,6 +220,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

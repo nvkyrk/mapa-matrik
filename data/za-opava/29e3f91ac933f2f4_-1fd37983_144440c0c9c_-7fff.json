@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-1fd37983:144440c0c9c:-7fff",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-1fd37983:144440c0c9c:-7fff",
+ "signature": "Ka V 30",
+ "parish": "Orlová",
+ "records": {
+  "O": "1936–1949"
+ },
+ "places": [
+  "Orlová"
+ ],
+ "scans": 207,
+ "points": [
+  {
+   "scan": 94,
+   "type": "O",
+   "year": 1941,
+   "months": "XII",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

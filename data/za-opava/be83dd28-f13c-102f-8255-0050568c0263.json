@@ -70,12 +70,64 @@
    "year_to": 1817,
    "place": "Ohrada",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1786,
+   "months": "XI",
+   "place": "Výškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1788,
+   "months": "III",
+   "place": "Výškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 108,
+   "type": "Z",
+   "year": 1789,
+   "months": "II–XII",
+   "place": "Výškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 109,
+   "type": "Z",
+   "year": 1791,
+   "months": "XI",
+   "place": "Výškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1812,
+   "months": "I",
+   "place": "Výškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 114,
+   "type": "Z",
+   "year": 1815,
+   "months": "II",
+   "place": "Výškovice",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

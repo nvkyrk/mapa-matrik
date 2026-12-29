@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88b406-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88b406-f13c-102f-8255-0050568c0263",
+ "signature": "Z Petrovice u Karviné 1797–1858",
+ "parish": "Petrovice u Karviné",
+ "records": {
+  "Z": "1797–1858"
+ },
+ "places": [
+  "Petrovice u Karviné",
+  "Prstná",
+  "Závada"
+ ],
+ "scans": 102,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1811,
+   "year_to": 1812,
+   "place": "Závada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1826,
+   "year_to": 1827,
+   "place": "Závada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 96,
+   "type": "Z",
+   "year": 1837,
+   "year_to": 1842,
+   "place": "Závada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1847,
+   "year_to": 1850,
+   "place": "Závada",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 101,
+   "type": "Z",
+   "year": 1854,
+   "months": "IV",
+   "place": "Závada",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

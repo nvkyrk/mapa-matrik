@@ -175,6 +175,93 @@
    "months": "X",
    "place": "Těškovice",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1812,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 133,
+   "type": "Z",
+   "year": 1797,
+   "months": "VII",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 136,
+   "type": "Z",
+   "year": 1801,
+   "months": "V",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1821,
+   "months": "III",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 148,
+   "type": "Z",
+   "year": 1824,
+   "months": "V",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 153,
+   "type": "Z",
+   "year": 1833,
+   "months": "X",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 154,
+   "type": "Z",
+   "year": 1834,
+   "months": "X",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 161,
+   "type": "Z",
+   "year": 1848,
+   "months": "XI",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 165,
+   "type": "Z",
+   "year": 1855,
+   "months": "III–XII",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 167,
+   "type": "Z",
+   "year": 1858,
+   "months": "VII",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 168,
+   "type": "Z",
+   "year": 1859,
+   "months": "II",
+   "place": "Těškovice",
+   "by": "nvkyrk"
   }
  ],
  "notes": [
@@ -189,6 +276,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

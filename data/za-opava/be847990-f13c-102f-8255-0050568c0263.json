@@ -16,12 +16,56 @@
    "year": 1874,
    "months": "IV",
    "by": "matriky-index"
+  },
+  {
+   "scan": 119,
+   "type": "Z",
+   "year": 1873,
+   "months": "V",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 121,
+   "type": "Z",
+   "year": 1875,
+   "months": "III–VI",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1877,
+   "months": "I",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1884,
+   "months": "I",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 145,
+   "type": "Z",
+   "year": 1891,
+   "months": "XII",
+   "place": "Těškovice",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

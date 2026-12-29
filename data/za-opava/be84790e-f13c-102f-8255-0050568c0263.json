@@ -76,12 +76,23 @@
    "year": 1894,
    "year_to": 1895,
    "by": "nvkyrk"
+  },
+  {
+   "scan": 101,
+   "type": "O",
+   "year": 1853,
+   "months": "I",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

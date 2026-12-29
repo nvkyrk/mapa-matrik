@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be892b3e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be892b3e-f13c-102f-8255-0050568c0263",
+ "signature": "N Karviná 1866–1889",
+ "parish": "Karviná",
+ "records": {
+  "N": "1866–1889"
+ },
+ "places": [
+  "Albrechtice",
+  "Karviná",
+  "Solca"
+ ],
+ "scans": 288,
+ "points": [
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1869,
+   "page": "52–53",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

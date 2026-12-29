@@ -127,6 +127,46 @@
    "months": "XI",
    "place": "Podvihov",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 49,
+   "type": "O",
+   "year": 1803,
+   "months": "V",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1825,
+   "months": "X",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1827,
+   "months": "V",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 56,
+   "type": "O",
+   "year": 1828,
+   "months": "V",
+   "place": "Těškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 57,
+   "type": "O",
+   "year": 1831,
+   "months": "VIII",
+   "place": "Těškovice",
+   "by": "nvkyrk"
   }
  ],
  "notes": [
@@ -141,6 +181,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

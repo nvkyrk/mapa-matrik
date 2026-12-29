@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88cba8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88cba8-f13c-102f-8255-0050568c0263",
+ "signature": "N Dobrá 1738–1758",
+ "parish": "Dobrá",
+ "records": {
+  "N": "1738–1758"
+ },
+ "places": [
+  "Dobrá"
+ ],
+ "scans": 199,
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1738,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1738,
+   "months": "VI–VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1738,
+   "months": "VIII–IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1738,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1739,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 197,
+   "type": "N",
+   "year": 1758,
+   "months": "IX",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

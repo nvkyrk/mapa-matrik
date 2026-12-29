@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13611",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13611",
+ "signature": "Z Mohelno 1926–1949, kniha 10653",
+ "parish": "Mohelno",
+ "records": {
+  "Z": "1926–1949"
+ },
+ "places": [
+  "Mohelno"
+ ],
+ "scans": 89,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1933,
+   "months": "VI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

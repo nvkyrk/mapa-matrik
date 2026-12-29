@@ -32,6 +32,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ],
  "points": [
@@ -60,6 +64,34 @@
    "type": "N",
    "year": 1798,
    "by": "atomioweb"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1811,
+   "months": "XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1792,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1793,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1808,
+   "months": "VI",
+   "by": "nvkyrk"
   }
  ]
 }

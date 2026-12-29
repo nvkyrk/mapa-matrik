@@ -32,6 +32,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ],
  "points": [
@@ -53,6 +57,29 @@
    "type": "O",
    "year": 1848,
    "by": "atomioweb"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1832,
+   "year_to": 1834,
+   "place": "Bohuslavice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1833,
+   "months": "X",
+   "place": "Bohuslavice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1828,
+   "months": "IX",
+   "by": "nvkyrk"
   }
  ]
 }

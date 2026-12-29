@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be889b1a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be889b1a-f13c-102f-8255-0050568c0263",
+ "signature": "Z Fryštát 1811–1886",
+ "parish": "Fryštát",
+ "records": {
+  "Z": "1811–1886"
+ },
+ "places": [
+  "Darkov",
+  "Ráj"
+ ],
+ "scans": 134,
+ "points": [
+  {
+   "scan": 99,
+   "type": "Z",
+   "year": 1857,
+   "year_to": 1858,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 112,
+   "type": "Z",
+   "year": 1873,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 113,
+   "type": "Z",
+   "year": 1874,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 122,
+   "type": "Z",
+   "year": 1880,
+   "year_to": 1881,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

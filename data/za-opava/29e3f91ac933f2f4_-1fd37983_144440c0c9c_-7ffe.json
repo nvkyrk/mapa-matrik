@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "29e3f91ac933f2f4:-1fd37983:144440c0c9c:-7ffe",
+ "url": "https://digi.archives.cz/da/permalink?xid=29e3f91ac933f2f4:-1fd37983:144440c0c9c:-7ffe",
+ "signature": "Ka V 31",
+ "parish": "Orlová",
+ "records": {
+  "O": "1936–1949"
+ },
+ "places": [
+  "Poruba"
+ ],
+ "scans": 95,
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1940,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1942,
+   "months": "V",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

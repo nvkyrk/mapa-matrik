@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6230",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6230",
+ "signature": "O Budišov 1699–1787, kniha č. 10103",
+ "parish": "Budišov",
+ "records": {
+  "O": "1699–1787"
+ },
+ "places": [
+  "Budišov"
+ ],
+ "scans": 113,
+ "points": [
+  {
+   "scan": 8,
+   "type": "O",
+   "year": 1703,
+   "year_to": 1704,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1704,
+   "year_to": 1705,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 10,
+   "type": "O",
+   "year": 1705,
+   "year_to": 1706,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 11,
+   "type": "O",
+   "year": 1706,
+   "year_to": 1707,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 12,
+   "type": "O",
+   "year": 1707,
+   "year_to": 1708,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 13,
+   "type": "O",
+   "year": 1708,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 18,
+   "type": "O",
+   "year": 1711,
+   "year_to": 1712,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

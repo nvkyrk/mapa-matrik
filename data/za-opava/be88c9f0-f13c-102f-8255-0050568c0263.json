@@ -21,12 +21,23 @@
    "type": "N",
    "year": 1670,
    "by": "schranka"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1668,
+   "months": "VIII",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "schranka",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

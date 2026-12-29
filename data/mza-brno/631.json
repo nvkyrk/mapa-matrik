@@ -34,12 +34,49 @@
    "scan": 125,
    "type": "Z",
    "year": 1911
+  },
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1872,
+   "year_to": 1873,
+   "page": "32–33",
+   "place": "Mohelno",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1879,
+   "months": "III",
+   "place": "Mohelno",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1914,
+   "months": "IX",
+   "place": "Mohelno",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1916,
+   "year_to": 1917,
+   "place": "Mohelno",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "michal-source",
    "date": "2026-11-24"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

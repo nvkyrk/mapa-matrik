@@ -1,0 +1,71 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "6517",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/6517",
+ "signature": "N, O Mohelno a vsi 1653–1695, kniha č. 10631",
+ "parish": "Mohelno",
+ "records": {
+  "N": "1653–1695",
+  "O": "1653–1695"
+ },
+ "places": [
+  "Mohelno",
+  "Lhánice"
+ ],
+ "scans": 188,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1674,
+   "months": "III",
+   "place": "Mohelno",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 55,
+   "type": "N",
+   "year": 1685,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1662,
+   "months": "X",
+   "place": "Lhánice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 64,
+   "type": "N",
+   "year": 1665,
+   "months": "VII",
+   "place": "Lhánice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1694,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1659,
+   "months": "V",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

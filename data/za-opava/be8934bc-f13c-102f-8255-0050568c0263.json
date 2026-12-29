@@ -353,6 +353,13 @@
    "months": "I",
    "place": "Poruba",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1798,
+   "months": "V",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -371,6 +378,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

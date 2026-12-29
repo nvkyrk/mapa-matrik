@@ -30,6 +30,40 @@
    "type": "Z",
    "year": 1811,
    "by": "atomioweb"
+  },
+  {
+   "scan": 5,
+   "type": "Z",
+   "year": 1803,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1814,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1811,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1818,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1806,
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -40,6 +74,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

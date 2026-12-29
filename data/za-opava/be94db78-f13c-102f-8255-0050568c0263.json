@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94db78-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94db78-f13c-102f-8255-0050568c0263",
+ "signature": "Z Bouzov 1789–1831",
+ "parish": "Bouzov",
+ "records": {
+  "Z": "1789–1831"
+ },
+ "places": [
+  "Bouzov"
+ ],
+ "scans": 189,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1793,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1828,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 55,
+   "type": "Z",
+   "year": 1830,
+   "months": "I",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

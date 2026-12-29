@@ -29,6 +29,10 @@
   {
    "by": "jkasztur",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ],
  "points": [
@@ -79,6 +83,14 @@
    "year_to": 1838,
    "place": "Závada",
    "by": "jkasztur"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1830,
+   "months": "V",
+   "place": "Závada",
+   "by": "nvkyrk"
   }
  ]
 }

@@ -144,6 +144,27 @@
    "year": 1784,
    "months": "II",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1733,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1754,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1755,
+   "months": "XI",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -162,6 +183,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

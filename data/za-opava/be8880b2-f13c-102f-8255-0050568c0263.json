@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8880b2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8880b2-f13c-102f-8255-0050568c0263",
+ "signature": "N Dolní Lutyně 1754–1781",
+ "parish": "Dolní Lutyně",
+ "records": {
+  "N": "1754–1781"
+ },
+ "places": [
+  "Dětmarovice",
+  "Lutyně",
+  "Nová Ves",
+  "Skřečoň",
+  "Věřňovice",
+  "Dolní Lutyně"
+ ],
+ "scans": 139,
+ "points": [
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1766,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1776,
+   "months": "I–V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 111,
+   "type": "N",
+   "year": 1776,
+   "year_to": 1777,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1777,
+   "months": "VII–IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 116,
+   "type": "N",
+   "year": 1777,
+   "year_to": 1778,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

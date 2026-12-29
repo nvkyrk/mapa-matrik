@@ -1,0 +1,64 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88ca72-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88ca72-f13c-102f-8255-0050568c0263",
+ "signature": "N Dobrá 1700–1727",
+ "parish": "Dobrá",
+ "records": {
+  "N": "1700–1727"
+ },
+ "places": [
+  "Dobrá"
+ ],
+ "scans": 227,
+ "points": [
+  {
+   "scan": 35,
+   "type": "N",
+   "year": 1705,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 37,
+   "type": "N",
+   "year": 1705,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1706,
+   "months": "I–II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 43,
+   "type": "N",
+   "year": 1706,
+   "year_to": 1707,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 47,
+   "type": "N",
+   "year": 1707,
+   "months": "VII–IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1707,
+   "year_to": 1708,
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

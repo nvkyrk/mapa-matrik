@@ -16,12 +16,58 @@
    "year": 1721,
    "months": "V",
    "by": "matriky-index"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1688,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1709,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 66,
+   "type": "N",
+   "year": 1671,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 91,
+   "type": "N",
+   "year": 1677,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1683,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1686,
+   "months": "VI",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

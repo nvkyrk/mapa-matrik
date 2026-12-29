@@ -37,6 +37,20 @@
    "year": 1820,
    "months": "I",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 24,
+   "type": "O",
+   "year": 1820,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1786,
+   "months": "I",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -55,6 +69,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

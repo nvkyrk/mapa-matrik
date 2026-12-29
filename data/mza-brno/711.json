@@ -1,0 +1,89 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "711",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/711",
+ "signature": "Z Bohuslavice u Konice 1888–1926, kniha 8756",
+ "parish": "Bohuslavice",
+ "records": {
+  "Z": "1888–1926"
+ },
+ "places": [
+  "Bohuslavice",
+  "Raková",
+  "Hačky"
+ ],
+ "scans": 262,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1896,
+   "place": "Bohuslavice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1904,
+   "year_to": 1905,
+   "place": "Bohuslavice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1907,
+   "place": "Bohuslavice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1912,
+   "year_to": 1913,
+   "place": "Bohuslavice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 38,
+   "type": "Z",
+   "year": 1919,
+   "year_to": 1920,
+   "place": "Bohuslavice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 56,
+   "type": "Z",
+   "year": 1895,
+   "year_to": 1896,
+   "place": "Raková",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1905,
+   "year_to": 1906,
+   "place": "Raková",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 84,
+   "type": "Z",
+   "year": 1913,
+   "year_to": 1914,
+   "place": "Raková",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

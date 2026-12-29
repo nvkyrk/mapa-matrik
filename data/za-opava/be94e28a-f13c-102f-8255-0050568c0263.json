@@ -1,0 +1,119 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94e28a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94e28a-f13c-102f-8255-0050568c0263",
+ "signature": "Z Bílá Lhota 1786–1839",
+ "parish": "Bílá Lhota",
+ "records": {
+  "Z": "1786–1839"
+ },
+ "places": [
+  "Bílá Lhota",
+  "Červená Lhota",
+  "Hrabí",
+  "Měník",
+  "Pateřín",
+  "Řimice",
+  "Trpín"
+ ],
+ "scans": 111,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 7,
+   "type": "Z",
+   "year": 1798,
+   "year_to": 1800,
+   "place": "Bílá Lhota",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1814,
+   "year_to": 1818,
+   "place": "Bílá Lhota",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1829,
+   "year_to": 1832,
+   "place": "Bílá Lhota",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1831,
+   "months": "VI",
+   "place": "Bílá Lhota",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1805,
+   "year_to": 1809,
+   "place": "Hrabí",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1807,
+   "months": "I–IV",
+   "place": "Hrabí",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1808,
+   "months": "XII",
+   "place": "Hrabí",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1816,
+   "year_to": 1820,
+   "place": "Hrabí",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1817,
+   "months": "X",
+   "place": "Hrabí",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1833,
+   "year_to": 1836,
+   "place": "Hrabí",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 93,
+   "type": "Z",
+   "year": 1836,
+   "months": "I",
+   "place": "Hrabí",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

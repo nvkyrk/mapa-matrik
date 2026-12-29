@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be888f8a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be888f8a-f13c-102f-8255-0050568c0263",
+ "signature": "F III 4",
+ "parish": "Doubrava",
+ "records": {
+  "O": "1850–1898"
+ },
+ "places": [
+  "Doubrava"
+ ],
+ "scans": 92,
+ "points": [
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1872,
+   "page": "38–39",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 66,
+   "type": "O",
+   "year": 1891,
+   "months": "VI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

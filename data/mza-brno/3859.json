@@ -45,6 +45,20 @@
    "year": 1750,
    "year_to": 1751,
    "by": "nvkyrk"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1718,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1722,
+   "months": "IX",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -55,6 +69,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

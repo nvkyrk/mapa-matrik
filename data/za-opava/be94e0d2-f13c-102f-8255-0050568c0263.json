@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94e0d2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94e0d2-f13c-102f-8255-0050568c0263",
+ "signature": "N, O, Z Bouzov 1648–1746",
+ "parish": "Bouzov",
+ "records": {
+  "N": "1648–1746",
+  "O": "1648–1746",
+  "Z": "1648–1746"
+ },
+ "places": [
+  "Bouzov"
+ ],
+ "scans": 284,
+ "points": [
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1681,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1688,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 72,
+   "type": "N",
+   "year": 1719,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 84,
+   "type": "N",
+   "year": 1725,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 188,
+   "type": "O",
+   "year": 1714,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 229,
+   "type": "Z",
+   "year": 1697,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 263,
+   "type": "Z",
+   "year": 1732,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 266,
+   "type": "Z",
+   "year": 1734,
+   "months": "XI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

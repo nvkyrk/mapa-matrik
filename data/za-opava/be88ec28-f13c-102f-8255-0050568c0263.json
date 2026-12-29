@@ -16,12 +16,48 @@
    "year": 1824,
    "months": "II",
    "by": "matriky-index"
+  },
+  {
+   "scan": 265,
+   "type": "N",
+   "year": 1790,
+   "months": "V",
+   "place": "Raškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 276,
+   "type": "N",
+   "year": 1798,
+   "months": "V",
+   "place": "Raškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 279,
+   "type": "N",
+   "year": 1800,
+   "months": "III",
+   "place": "Raškovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 298,
+   "type": "N",
+   "year": 1811,
+   "months": "VI",
+   "place": "Raškovice",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

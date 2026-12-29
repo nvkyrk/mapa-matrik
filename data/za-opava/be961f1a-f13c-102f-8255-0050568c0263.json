@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be961f1a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be961f1a-f13c-102f-8255-0050568c0263",
+ "signature": "Z Měrotín 1841–1881",
+ "parish": "Měrotín",
+ "records": {
+  "Z": "1841–1881"
+ },
+ "places": [
+  "Měrotín"
+ ],
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 151,
+   "type": "Z",
+   "year": 1865,
+   "months": "XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 155,
+   "type": "Z",
+   "year": 1879,
+   "months": "X",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

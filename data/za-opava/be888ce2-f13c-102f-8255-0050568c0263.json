@@ -41,12 +41,30 @@
    "type": "N",
    "year": 1850,
    "by": "nvkyrk"
+  },
+  {
+   "scan": 112,
+   "type": "N",
+   "year": 1859,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 114,
+   "type": "N",
+   "year": 1861,
+   "months": "XI",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

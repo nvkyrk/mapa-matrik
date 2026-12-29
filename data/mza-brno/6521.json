@@ -75,6 +75,22 @@
    "year": 1793,
    "months": "I",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1794,
+   "months": "III",
+   "place": "Mohelno",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 57,
+   "type": "N",
+   "year": 1788,
+   "months": "II",
+   "place": "Mohelno",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -93,6 +109,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

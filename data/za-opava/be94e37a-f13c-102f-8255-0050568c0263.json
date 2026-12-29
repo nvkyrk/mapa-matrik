@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94e37a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94e37a-f13c-102f-8255-0050568c0263",
+ "signature": "O Bílá Lhota 1786–1839",
+ "parish": "Bílá Lhota",
+ "records": {
+  "O": "1786–1839"
+ },
+ "places": [
+  "Bílá Lhota",
+  "Červená Lhota",
+  "Hrabí",
+  "Měník",
+  "Pateřín",
+  "Řimice",
+  "Trpín"
+ ],
+ "scans": 69,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 17,
+   "type": "O",
+   "year": 1812,
+   "place": "Hrabí",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 68,
+   "type": "O",
+   "year": 1828,
+   "year_to": 1831,
+   "place": "Pateřín",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

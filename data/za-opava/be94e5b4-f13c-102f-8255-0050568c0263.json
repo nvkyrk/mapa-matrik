@@ -1,0 +1,144 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be94e5b4-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be94e5b4-f13c-102f-8255-0050568c0263",
+ "signature": "N Moravičany 1678–1755",
+ "parish": "Moravičany",
+ "records": {
+  "N": "1678–1755"
+ },
+ "places": [
+  "Moravičany"
+ ],
+ "points": [
+  {
+   "scan": 99,
+   "type": "N",
+   "year": 1715,
+   "year_to": 1716,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 118,
+   "type": "N",
+   "year": 1721,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1722,
+   "year_to": 1723,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1723,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 128,
+   "type": "N",
+   "year": 1723,
+   "year_to": 1724,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1725,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1726,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1727,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1728,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 153,
+   "type": "N",
+   "year": 1729,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 158,
+   "type": "N",
+   "year": 1730,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 159,
+   "type": "N",
+   "year": 1730,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1731,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 169,
+   "type": "N",
+   "year": 1732,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 176,
+   "type": "N",
+   "year": 1733,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 178,
+   "type": "N",
+   "year": 1733,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 181,
+   "type": "N",
+   "year": 1734,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 187,
+   "type": "N",
+   "year": 1735,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 192,
+   "type": "N",
+   "year": 1735,
+   "months": "XI–XII",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

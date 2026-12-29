@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8883d2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8883d2-f13c-102f-8255-0050568c0263",
+ "signature": "N Dolní Lutyně 1824–1830",
+ "parish": "Dolní Lutyně",
+ "records": {
+  "N": "1824–1830"
+ },
+ "places": [
+  "Dětmarovice",
+  "Lutyně",
+  "Koukolná",
+  "Nová Ves",
+  "Skřečoň",
+  "Věřňovice",
+  "Dolní Lutyně"
+ ],
+ "scans": 128,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 48,
+   "type": "N",
+   "year": 1825,
+   "months": "XI",
+   "place": "Dětmarovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1825,
+   "months": "XII",
+   "place": "Dětmarovice",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1825,
+   "months": "IV",
+   "place": "Koukolná",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

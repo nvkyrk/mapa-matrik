@@ -83,6 +83,13 @@
    "year": 1806,
    "months": "IX",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 32,
+   "type": "O",
+   "year": 1816,
+   "months": "XI",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -93,6 +100,10 @@
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

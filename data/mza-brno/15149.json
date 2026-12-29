@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "15149",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/15149",
+ "signature": "N Pohořelice 1907–1925, kniha 3218",
+ "parish": "Pohořelice",
+ "records": {
+  "N": "1907–1925"
+ },
+ "places": [
+  "Pohořelice"
+ ],
+ "scans": 285,
+ "points": [
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1908,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1909,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 76,
+   "type": "N",
+   "year": 1912,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 90,
+   "type": "N",
+   "year": 1913,
+   "months": "IV–V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 94,
+   "type": "N",
+   "year": 1913,
+   "months": "VIII",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

@@ -60,6 +60,13 @@
    "year": 1827,
    "months": "XI",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1849,
+   "months": "XII",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -74,6 +81,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

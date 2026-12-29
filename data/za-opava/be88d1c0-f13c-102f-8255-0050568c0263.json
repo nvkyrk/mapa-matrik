@@ -1,0 +1,65 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88d1c0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88d1c0-f13c-102f-8255-0050568c0263",
+ "signature": "O Dobrá 1784–1846",
+ "parish": "Dobrá",
+ "records": {
+  "O": "1784–1846"
+ },
+ "places": [
+  "Dobrá",
+  "Vyšní Lhoty",
+  "Vojkovice"
+ ],
+ "scans": 135,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 6,
+   "type": "O",
+   "year": 1791,
+   "place": "Dobrá",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1816,
+   "year_to": 1817,
+   "place": "Dobrá",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 36,
+   "type": "O",
+   "year": 1830,
+   "year_to": 1831,
+   "place": "Dobrá",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1836,
+   "year_to": 1837,
+   "place": "Dobrá",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 115,
+   "type": "O",
+   "year": 1834,
+   "months": "XI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

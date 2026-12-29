@@ -61,12 +61,93 @@
    "year": 1864,
    "months": "XI",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 15,
+   "type": "Z",
+   "year": 1827,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 16,
+   "type": "Z",
+   "year": 1833,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 17,
+   "type": "Z",
+   "year": 1834,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1843,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1846,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1849,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 44,
+   "type": "Z",
+   "year": 1878,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 50,
+   "type": "Z",
+   "year": 1885,
+   "months": "XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 53,
+   "type": "Z",
+   "year": 1889,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 58,
+   "type": "Z",
+   "year": 1895,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 66,
+   "type": "Z",
+   "year": 1900,
+   "months": "XII",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

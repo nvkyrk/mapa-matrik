@@ -1,0 +1,73 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87a1b0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87a1b0-f13c-102f-8255-0050568c0263",
+ "signature": "Z Choryně 1788–1854",
+ "parish": "Choryně",
+ "records": {
+  "Z": "1788–1854"
+ },
+ "places": [
+  "Choryně"
+ ],
+ "scans": 52,
+ "points": [
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1810,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1818,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1825,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1830,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1847,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 46,
+   "type": "Z",
+   "year": 1847,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1848,
+   "months": "VI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

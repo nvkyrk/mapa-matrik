@@ -1,0 +1,81 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "5490",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/5490",
+ "signature": "Z Bohuslavice u Konice 1858–1887, kniha 8755",
+ "parish": "Bohuslavice",
+ "records": {
+  "Z": "1858–1887"
+ },
+ "places": [
+  "Bohuslavice",
+  "Raková",
+  "Hačky"
+ ],
+ "scans": 173,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1860,
+   "year_to": 1862,
+   "place": "Raková",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 40,
+   "type": "Z",
+   "year": 1871,
+   "year_to": 1872,
+   "place": "Raková",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 42,
+   "type": "Z",
+   "year": 1873,
+   "months": "IV",
+   "place": "Raková",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 45,
+   "type": "Z",
+   "year": 1876,
+   "place": "Raková",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1862,
+   "year_to": 1864,
+   "place": "Hačky",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 86,
+   "type": "Z",
+   "year": 1871,
+   "year_to": 1872,
+   "place": "Hačky",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1878,
+   "place": "Hačky",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

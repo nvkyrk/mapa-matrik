@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87a462-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87a462-f13c-102f-8255-0050568c0263",
+ "signature": "Z Choryně 1855–1903",
+ "parish": "Choryně",
+ "records": {
+  "Z": "1855–1903"
+ },
+ "places": [
+  "Choryně"
+ ],
+ "scans": 155,
+ "points": [
+  {
+   "scan": 8,
+   "type": "Z",
+   "year": 1863,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 11,
+   "type": "Z",
+   "year": 1866,
+   "months": "VII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1883,
+   "months": "VI",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

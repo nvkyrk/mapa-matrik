@@ -23,12 +23,23 @@
    "year": 1850,
    "months": "VIII",
    "by": "matriky-index"
+  },
+  {
+   "scan": 323,
+   "type": "N",
+   "year": 1829,
+   "months": "VII",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

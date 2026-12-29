@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "mza-brno",
+ "portal": "actapublica",
+ "portal_id": "13519",
+ "url": "https://www.mza.cz/actapublica/matrika/detail/13519",
+ "signature": "Z Tasov 1860–1949, kniha 10925",
+ "parish": "Tasov",
+ "records": {
+  "Z": "1860–1949"
+ },
+ "places": [
+  "Tasov",
+  "Březka",
+  "Čikov"
+ ],
+ "scans": 248,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1873,
+   "year_to": 1875,
+   "place": "Čikov",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 194,
+   "type": "Z",
+   "year": 1875,
+   "months": "I",
+   "place": "Čikov",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1892,
+   "year_to": 1894,
+   "place": "Čikov",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 206,
+   "type": "Z",
+   "year": 1915,
+   "year_to": 1918,
+   "place": "Čikov",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 210,
+   "type": "Z",
+   "year": 1926,
+   "year_to": 1928,
+   "place": "Čikov",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

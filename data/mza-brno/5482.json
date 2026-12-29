@@ -18,6 +18,19 @@
    "type": "N",
    "year": 1841,
    "by": "atomioweb"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1831,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1837,
+   "months": "XI",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -28,6 +41,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

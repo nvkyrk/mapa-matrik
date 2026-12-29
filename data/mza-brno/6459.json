@@ -21,6 +21,13 @@
    "year": 1771,
    "months": "VI",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 9,
+   "type": "O",
+   "year": 1745,
+   "months": "XI",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -31,6 +38,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

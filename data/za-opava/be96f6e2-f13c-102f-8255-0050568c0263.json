@@ -1,0 +1,32 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be96f6e2-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be96f6e2-f13c-102f-8255-0050568c0263",
+ "signature": "Z Luká 1786–1808",
+ "parish": "Luká",
+ "records": {
+  "Z": "1786–1808"
+ },
+ "places": [
+  "Luká"
+ ],
+ "scans": 36,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 1,
+   "type": "Z",
+   "year": 1786,
+   "months": "IV",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

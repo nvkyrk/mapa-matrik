@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ea988-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ea988-f13c-102f-8255-0050568c0263",
+ "signature": "Hr V 18",
+ "parish": "Pustá Polom",
+ "records": {
+  "Z": "1902–1945",
+  "iZ": "1902–1945"
+ },
+ "places": [
+  "Těškovice"
+ ],
+ "scans": 132,
+ "points": [
+  {
+   "scan": 12,
+   "type": "Z",
+   "year": 1904,
+   "page": "18–19",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1908,
+   "months": "IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 54,
+   "type": "Z",
+   "year": 1919,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 72,
+   "type": "Z",
+   "year": 1925,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1928,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 123,
+   "type": "Z",
+   "year": 1945,
+   "page": "238",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

@@ -20,12 +20,37 @@
    "year": 1867,
    "months": "VI",
    "by": "nvkyrk"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1882,
+   "months": "IX",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 58,
+   "type": "O",
+   "year": 1883,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 157,
+   "type": "O",
+   "year": 1912,
+   "months": "I",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

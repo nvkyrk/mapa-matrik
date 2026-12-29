@@ -31,6 +31,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ],
  "points": [
@@ -99,6 +103,102 @@
    "type": "Z",
    "year": 1680,
    "by": "atomioweb"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1660,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 38,
+   "type": "N",
+   "year": 1677,
+   "months": "VIII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1686,
+   "months": "XI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1661,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 133,
+   "type": "O",
+   "year": 1664,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 153,
+   "type": "O",
+   "year": 1686,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1704,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1705,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1698,
+   "months": "VI",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 213,
+   "type": "Z",
+   "year": 1703,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 215,
+   "type": "Z",
+   "year": 1705,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 259,
+   "type": "Z",
+   "year": 1687,
+   "months": "XII",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 264,
+   "type": "Z",
+   "year": 1690,
+   "months": "II",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 271,
+   "type": "Z",
+   "year": 1694,
+   "months": "II",
+   "by": "nvkyrk"
   }
  ]
 }

@@ -59,12 +59,99 @@
    "year": 1750,
    "year_to": 1751,
    "by": "nvkyrk"
+  },
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1728,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1729,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1730,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1731,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1731,
+   "months": "X",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1732,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1733,
+   "months": "I",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1733,
+   "months": "III",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 36,
+   "type": "N",
+   "year": 1734,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 42,
+   "type": "N",
+   "year": 1735,
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1738,
+   "months": "V",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 115,
+   "type": "N",
+   "year": 1751,
+   "months": "III–IV",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 125,
+   "type": "N",
+   "year": 1752,
+   "by": "nvkyrk"
   }
  ],
  "sources": [
   {
    "by": "nvkyrk",
    "date": "2026-12-23"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }

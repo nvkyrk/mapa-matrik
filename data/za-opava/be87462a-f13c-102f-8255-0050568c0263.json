@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be87462a-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be87462a-f13c-102f-8255-0050568c0263",
+ "signature": "Z Starý Jičín 1822–1902",
+ "parish": "Starý Jičín",
+ "records": {
+  "Z": "1822–1902"
+ },
+ "places": [
+  "Janovice",
+  "Kojetín",
+  "Petřkovice"
+ ],
+ "scans": 110,
+ "order": "by_village",
+ "points": [
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1829,
+   "months": "III",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 81,
+   "type": "Z",
+   "year": 1831,
+   "months": "VI",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 83,
+   "type": "Z",
+   "year": 1840,
+   "months": "VIII",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 87,
+   "type": "Z",
+   "year": 1857,
+   "months": "IV",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 92,
+   "type": "Z",
+   "year": 1870,
+   "months": "II",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 94,
+   "type": "Z",
+   "year": 1875,
+   "months": "V",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  },
+  {
+   "scan": 95,
+   "type": "Z",
+   "year": 1877,
+   "months": "V",
+   "place": "Kojetín",
+   "by": "nvkyrk"
+  }
+ ],
+ "sources": [
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
+  }
+ ]
+}

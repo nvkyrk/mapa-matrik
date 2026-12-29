@@ -30,6 +30,13 @@
    "type": "O",
    "year": 1885,
    "by": "atomioweb"
+  },
+  {
+   "scan": 26,
+   "type": "O",
+   "year": 1865,
+   "months": "V",
+   "by": "nvkyrk"
   }
  ],
  "sources": [
@@ -40,6 +47,10 @@
   {
    "by": "matriky-index",
    "date": "2026-12-27"
+  },
+  {
+   "by": "nvkyrk",
+   "date": "2026-12-29"
   }
  ]
 }
